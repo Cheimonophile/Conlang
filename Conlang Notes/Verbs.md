@@ -161,7 +161,7 @@ Periphrastic tenses are formed with an auxiliary verb followed by a participle o
 
 The progressive tenses convey that an action is ongoing.  They are formed with [ár](Dictionary/Verbs/ár.md) + present participle.
 
-e.g. art attrahient (it is attracting)
+e.g. ast attrahient (it is attracting)
 
 #### Habitual
 

@@ -1,0 +1,15 @@
+filters:
+  and:
+    - file.inFolder("Dictionary/Verbs")
+    - file.ext == "md"
+views:
+  - type: table
+    name: Verbs
+    order:
+      - file.name
+      - Translations
+      - Transitivity
+      - Aspect
+    sort: []
+    columnSize:
+      note.Translations: 300
